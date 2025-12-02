@@ -1,0 +1,24 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.page-header{
+    padding: 10px;
+    border-bottom: 3px solid black;
+}
+.card{
+    width: 300px;
+    margin:0 auto;
+    border: 2px solid black;
+    padding: 10px;
+    margin-top: 20px;
+    box-shadow: 3px 3px 10px;
+     
+}
+.page-footer{
+    padding: 5px;
+    border-top: 3px solid black;
+    margin-top: 20px;
+}
